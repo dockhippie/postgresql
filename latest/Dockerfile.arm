@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/alpine:3.23-arm@sha256:f65f778cf212cc52e13f384cee7052443550081ab95873dbd9b5050194df0fe7
+FROM ghcr.io/dockhippie/alpine:3.25-arm@sha256:724f090b8ea687f472759d6c8e43cfea088579e9a6ab2a1bf774c53557063499
 
 VOLUME ["/var/lib/postgresql", "/var/lib/backup", "/etc/postgresql/init.d", "/etc/postgresql/conf.d"]
 EXPOSE 5432
